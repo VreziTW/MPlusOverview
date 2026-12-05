@@ -1,0 +1,17 @@
+## Interface: 120000, 120001, 120005
+
+## Title: M+ Overview
+## Notes: Shows your best Mythic+ keys (level, score, icon) below the Dungeons & Raids window. Auto sign-up and auto-accept included.
+## Notes-frFR: Affiche tes meilleures clés M+ (niveau, score, icône) sous la fenêtre Donjons & Raids. Inscription et acceptation auto incluses.
+## Author: Quentin
+## Version: 1.0.0
+## Category: Mythic+
+## IconTexture: Interface\Icons\Achievement_ChallengeMode_Gold
+
+## SavedVariables: MPlusOverviewDB
+
+## AddonCompartmentFunc: MPlusOverview_OnCompartmentClick
+## AddonCompartmentFuncOnEnter: MPlusOverview_OnCompartmentEnter
+## AddonCompartmentFuncOnLeave: MPlusOverview_OnCompartmentLeave
+
+MPlusOverview.lua
