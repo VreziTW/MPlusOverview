@@ -4,7 +4,7 @@
 ## Notes: Shows your best Mythic+ keys (level, score, icon) below the Dungeons & Raids window. Auto sign-up and auto-accept included.
 ## Notes-frFR: Affiche tes meilleures clés M+ (niveau, score, icône) sous la fenêtre Donjons & Raids. Inscription et acceptation auto incluses.
 ## Author: VreziTW
-## Version: 1.0.1
+## Version: 1.0.1.5
 ## Category: Mythic+
 ## IconTexture: Interface\Icons\Achievement_ChallengeMode_Gold
 

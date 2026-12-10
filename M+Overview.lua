@@ -1256,6 +1256,11 @@ local function BuildSettings()
     content:SetSize(528, 10)
     sf:SetScrollChild(content)
     local notes = Text(content, [[
+1.0.1.5
+
+ - Remove the Patch 12.2 on the file
+ - Remove the Mythic+ Season 3 dungeons are loaded automatically from the game
+
 1.0.1
 
 - Added support for patch 12.2 (Eclipse)
