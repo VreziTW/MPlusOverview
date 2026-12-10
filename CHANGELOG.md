@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.1.5
+
+- Fix the file .lua
+
+- Remove the patch 12.2 on the file
+
+- Remove the Mythic+ Season 3 dungeons are loaded automatically from the game
+
 ## 1.0.1
 
 ### New
