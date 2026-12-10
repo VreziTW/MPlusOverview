@@ -1,0 +1,5 @@
+<Bindings>
+    <Binding name="MPLUSOVERVIEW_SETTINGS" header="MPLUSOVERVIEW" category="MPLUSOVERVIEW">
+        MPlusOverview_ToggleSettings()
+    </Binding>
+</Bindings>
